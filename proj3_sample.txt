@@ -1,0 +1,16 @@
+States: s p q h #
+Alphabet: a #
+Start: s #
+Halting: h #
+
+Transitions: 
+s a s >
+s _ p <
+s * h >
+p a q _
+p _ p <
+p * h >
+q a p <
+q _ p < 
+q * h >
+
